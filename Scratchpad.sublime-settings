@@ -1,0 +1,11 @@
+{
+    // Path to the scratchpad file
+    // You can use absolute paths or paths with ~ for home directory
+    // If not specified, defaults to Sublime Text config folder
+    // Examples:
+    // "scratchpad_path": "~/Documents/scratchpad.txt"
+    // "scratchpad_path": "/home/username/notes/scratchpad.txt"
+    // "scratchpad_path": "C:\\Users\\username\\Documents\\scratchpad.txt"
+    
+    "scratchpad_path": null
+}

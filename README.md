@@ -24,6 +24,29 @@ You can also type "Scratch Pad" in command panel(ctrl+shift+p) to edit the scrat
 
 This will help you stay organized with all your notes, as it will allow you to easily search your file contents. The time-stamp is a very useful feature to organize your notes.
 
+## Configuration
+
+You can customize the location of the scratchpad file through the plugin settings:
+
+1. Go to `Preferences → Package Settings → Scratchpad → Settings – User`
+2. Add the following configuration:
+
+```json
+{
+    // Path to your scratchpad file
+    "scratchpad_path": "~/Documents/my_notes.txt"
+}
+```
+
+### Supported Path Formats:
+- **Absolute paths**: `/home/username/notes/scratchpad.txt`
+- **Paths with tilde**: `~/Documents/scratchpad.txt`
+- **Windows paths**: `C:\\Users\\username\\Documents\\scratchpad.txt`
+
+If no custom path is specified, the scratchpad file will be created in the Sublime Text configuration directory (default behavior).
+
+The plugin will automatically create the directory structure if it doesn't exist.
+
 ## Installation
 
 You can install this plugin from package control. Once you have package control installed type
